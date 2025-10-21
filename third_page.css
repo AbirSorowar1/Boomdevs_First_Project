@@ -1,0 +1,88 @@
+/* ---------- Third Page Section ---------- */
+.third_page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 100px;
+    background-color: #fff;
+    gap: 40px;
+    height: 500px;
+    position: relative;
+}
+
+.third_page .left_side,
+.third_page .right_side {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+.third_page .left_side h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.third_page .left_side p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.third_page .left_side h3 {
+    font-weight: 700;
+    color: red;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.third_page .left_side h3:hover {
+    color: #b30000;
+}
+
+.third_page .right_side .image-container {
+    position: relative;
+    display: inline-block;
+}
+
+.third_page .right_side img {
+    width: 513px;
+    height: 363px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.third_page .right_side img:hover {
+    transform: scale(1.05);
+}
+
+.third_page .right_side .play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 48px;
+    color: red;
+    /* Red triangle */
+    background-color: white;
+    /* Remove extra background */
+
+    /* White circle border */
+    border-radius: 50%;
+    padding: 10px;
+    transition: color 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+    z-index: 10;
+    /* Ensure icon is above image */
+}
+
+.third_page .right_side .play-icon:hover {
+    color: #b30000;
+    /* Darker red on hover */
+    /* Slightly off-white on hover */
+    transform: translate(-50%, -50%) scale(1.1);
+}

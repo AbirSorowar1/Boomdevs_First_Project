@@ -1,0 +1,112 @@
+/* ---------- Second Page Section ---------- */
+.sec_page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 100px;
+    background-color: #fff;
+    gap: 40px;
+    height: 500px;
+    position: relative;
+}
+
+.left_side,
+.right_side {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+/* ---------- Left text section ---------- */
+.left_side h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.left_side p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.left_side h3 {
+    font-weight: 700;
+    color: red;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.left_side h3:hover {
+    color: #b30000;
+}
+
+/* ---------- Right side images and ellipse ---------- */
+.right_side {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ellipse background behind main image */
+.right_side::before {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    background: radial-gradient(circle at center, rgba(21, 12, 70, 0.4), transparent 70%);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    filter: blur(5px);
+}
+
+/* All image styles */
+.right_side img {
+    position: absolute;
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+/* Main image center */
+.right_side img:nth-child(1) {
+    position: relative;
+    width: 220px;
+    z-index: 2;
+}
+
+/* Center-right */
+.right_side img:nth-child(2) {
+    top: 50%;
+    right: 170px;
+    width: 130px;
+}
+
+/* Center-left */
+.right_side img:nth-child(3) {
+    top: 25%;
+    left: 170px;
+    width: 110px;
+}
+
+/* Bottom-left */
+.right_side img:nth-child(4) {
+    bottom: -40px;
+    left: 30%;
+    width: 130px;
+}
+
+/* Hover effect on all images */
+.right_side img:hover {
+    transform: scale(1.05);
+}

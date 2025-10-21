@@ -1,0 +1,326 @@
+/* ---------- Fifth Page Section ---------- */
+.fifth_page {
+    display: flex;
+    flex-direction: column;
+    padding: 5vw 10vw;
+    background-color: #1d3277;
+    gap: 3vw;
+    min-height: 400px;
+}
+
+.fifth_page .text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    max-width: 600px;
+}
+
+.fifth_page .text h4 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: red;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.fifth_page .text h1 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #fff;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.fifth_page .text p {
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    color: #fff;
+    line-height: 1.8;
+}
+
+.box_container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2vw;
+    width: 100%;
+}
+
+.box {
+    background-color: #fff;
+    width: clamp(250px, 25vw, 348px);
+    height: clamp(600px, 70vh, 937px);
+    border-radius: 10px;
+    padding: clamp(15px, 2vw, 20px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.icon_circle {
+    background-color: red;
+    width: clamp(70px, 8vw, 96px);
+    height: clamp(70px, 8vw, 96px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.fa-solid.fa-heart {
+    color: #fff;
+    font-size: clamp(40px, 6vw, 30px);
+}
+
+.new_circle {
+    background-color: orange;
+    color: #fff;
+    width: 89px;
+    height: 90px;
+    border-radius: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+    font-weight: 600;
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translate(50%, -50%);
+    /* Centers the circle at the top-right corner */
+    padding: 29px 16px;
+}
+
+.box h3 {
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.box h6 {
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    font-weight: 500;
+    margin-bottom: 1rem;
+    color: #555;
+}
+
+.box .price {
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    font-weight: 700;
+    color: red;
+    margin-bottom: 0;
+}
+
+.box .per_month {
+    color: #6c85df;
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.box p {
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.box .try_free_button {
+    background-color: red;
+    color: #fff;
+    width: clamp(200px, 20vw, 243px);
+    height: clamp(40px, 5vh, 52px);
+    border-radius: 5px;
+    padding: 15px 40px;
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.box .try_free_button:hover {
+    background-color: darkred;
+}
+
+.feature_row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0.5rem;
+}
+
+.check_circle {
+    width: clamp(24px, 3vw, 32px);
+    height: clamp(24px, 3vw, 32px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.green_circle {
+    background-color: green;
+}
+
+.ash_circle {
+    background-color: #999;
+}
+
+.check_icon {
+    color: #fff;
+    font-size: clamp(12px, 1.5vw, 16px);
+}
+
+.feature_text {
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    color: #555;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1024px) {
+    .fifth_page {
+        padding: 5vw;
+        min-height: auto;
+    }
+
+    .box_container {
+        gap: 3vw;
+    }
+
+    .box {
+        width: clamp(200px, 30vw, 280px);
+        height: clamp(500px, 60vh, 800px);
+    }
+
+    .try_free_button {
+        width: clamp(180px, 25vw, 220px);
+        height: clamp(35px, 4.5vh, 48px);
+    }
+
+    .check_circle {
+        width: clamp(20px, 2.5vw, 28px);
+        height: clamp(20px, 2.5vw, 28px);
+    }
+
+    .check_icon {
+        font-size: clamp(10px, 1.2vw, 14px);
+    }
+
+    .new_circle {
+        width: 80px;
+        height: 81px;
+        border-radius: 47px;
+        font-size: clamp(0.7rem, 1.1vw, 0.8rem);
+        padding: 26px 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .fifth_page {
+        padding: 4vw;
+    }
+
+    .fifth_page .text h1 {
+        font-size: clamp(1.2rem, 4vw, 1.5rem);
+    }
+
+    .fifth_page .text p {
+        font-size: clamp(0.8rem, 2.5vw, 1rem);
+    }
+
+    .box_container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box {
+        width: clamp(250px, 80vw, 320px);
+        height: clamp(500px, 65vh, 850px);
+    }
+
+    .icon_circle {
+        width: clamp(60px, 7vw, 80px);
+        height: clamp(60px, 7vw, 80px);
+    }
+
+    .try_free_button {
+        width: clamp(200px, 70vw, 280px);
+        height: clamp(35px, 4.5vh, 48px);
+    }
+
+    .check_circle {
+        width: clamp(20px, 2.5vw, 28px);
+        height: clamp(20px, 2.5vw, 28px);
+    }
+
+    .check_icon {
+        font-size: clamp(10px, 1.2vw, 14px);
+    }
+
+    .new_circle {
+        width: 71px;
+        height: 72px;
+        border-radius: 42px;
+        font-size: clamp(0.6rem, 1vw, 0.7rem);
+        padding: 23px 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .fifth_page {
+        padding: 3vw;
+    }
+
+    .box {
+        width: clamp(200px, 90vw, 280px);
+        height: clamp(450px, 60vh, 700px);
+    }
+
+    .icon_circle {
+        width: clamp(50px, 6vw, 70px);
+        height: clamp(50px, 6vw, 70px);
+    }
+
+    .try_free_button {
+        width: clamp(180px, 80vw, 260px);
+        height: clamp(32px, 4vh, 44px);
+        font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+        padding: 10px 30px;
+    }
+
+    .check_circle {
+        width: clamp(18px, 2vw, 24px);
+        height: clamp(18px, 2vw, 24px);
+    }
+
+    .check_icon {
+        font-size: clamp(8px, 1vw, 12px);
+    }
+
+    .new_circle {
+        width: 62px;
+        height: 63px;
+        border-radius: 36px;
+        font-size: clamp(0.5rem, 0.9vw, 0.6rem);
+        padding: 20px 11px;
+    }
+
+    .box h3,
+    .box .price {
+        font-size: clamp(1rem, 2vw, 1.2rem);
+    }
+
+    .box h6,
+    .box p,
+    .box .per_month,
+    .feature_text {
+        font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    }
+}

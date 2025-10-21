@@ -1,0 +1,340 @@
+/* ---------- Seventh Page Section ---------- */
+.seventh_page {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(40px, 5vw, 80px) clamp(50px, 7vw, 100px);
+    background-color: #fff;
+    gap: clamp(20px, 3vw, 40px);
+    min-height: 500px;
+    position: relative;
+}
+
+.seventh_page .first_top {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.seventh_page .sev_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.seventh_page .sev_text h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #FF6551;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.seventh_page .sev_text h1 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #000;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.seventh_page .sev_text p {
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    color: #555;
+    line-height: 1.8;
+}
+
+.search_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    margin-bottom: 20px;
+}
+
+.search_bar {
+    width: 688px;
+    height: 58px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 0 15px;
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    outline: none;
+}
+
+.subscribe_button {
+    width: 117px;
+    height: 58px;
+    border: 1px solid #000;
+    border-radius: 0 5px 5px 0;
+    background-color: #FF6551;
+    color: #fff;
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.info_boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+}
+
+.info_box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    padding: 15px;
+}
+
+.info_box h5 {
+    font-weight: 700;
+    color: #000;
+    font-size: clamp(1rem, 1.5vw, 1.1rem);
+    margin-bottom: 10px;
+}
+
+.info_box p {
+    font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+    color: #555;
+    line-height: 1.5;
+    margin: 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info_box p i {
+    color: #FF6551;
+    font-size: clamp(1rem, 1.5vw, 1.1rem);
+}
+
+.info_box p span {
+    flex: 1;
+    text-align: left;
+}
+
+/* Specific styling for "Get In Touch" info box */
+.info_box:has(h5:where(:text("Get In Touch"))) {
+    align-items: flex-start;
+    text-align: left;
+}
+
+.info_box:has(h5:where(:text("Get In Touch"))) p {
+    gap: 4px;
+    justify-content: flex-start;
+}
+
+/* ---------- Footer Bar ---------- */
+.footer_bar {
+    width: 1440px;
+    height: 74px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 272px;
+    opacity: 1;
+    transform: rotate(0deg);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.footer_text {
+    width: 359px;
+    height: 24px;
+    font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+    color: #000;
+    line-height: 24px;
+    margin: 0;
+}
+
+.social_icons {
+    width: 236px;
+    height: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.social_link {
+    color: #FF6551;
+    font-size: 24px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    opacity: 1;
+    transform: rotate(0deg);
+}
+
+.social_link:hover {
+    color: #FF6551;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1440px) {
+    .seventh_page {
+        padding: clamp(30px, 4vw, 60px) clamp(40px, 6vw, 80px);
+    }
+
+    .search_bar {
+        width: clamp(300px, 50vw, 500px);
+        height: 50px;
+    }
+
+    .subscribe_button {
+        width: 100px;
+        height: 50px;
+    }
+
+    .info_boxes {
+        gap: 15px;
+    }
+
+    .info_box {
+        padding: 10px;
+    }
+
+    .footer_bar {
+        width: 100%;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .seventh_page {
+        padding: clamp(20px, 3vw, 40px) clamp(30px, 5vw, 60px);
+    }
+
+    .info_boxes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info_box {
+        width: clamp(250px, 80vw, 320px);
+    }
+
+    .search_bar {
+        width: clamp(250px, 70vw, 400px);
+        height: 45px;
+    }
+
+    .subscribe_button {
+        width: 90px;
+        height: 45px;
+    }
+
+    .footer_bar {
+        height: 60px;
+        margin-top: 200px;
+    }
+
+    .footer_content {
+        flex-direction: column;
+        gap: 10px;
+        padding: 0 15px;
+    }
+
+    .footer_text {
+        width: 100%;
+        text-align: center;
+        font-size: clamp(0.7rem, 2vw, 0.8rem);
+        height: 20px;
+        line-height: 20px;
+    }
+
+    .social_icons {
+        width: 180px;
+        height: 20px;
+        gap: 15px;
+    }
+
+    .social_link {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .seventh_page {
+        padding: clamp(15px, 2vw, 30px) clamp(20px, 4vw, 40px);
+    }
+
+    .sev_text h1 {
+        font-size: clamp(1.2rem, 4vw, 1.5rem);
+    }
+
+    .sev_text p {
+        font-size: clamp(0.8rem, 2.5vw, 1rem);
+    }
+
+    .search_bar {
+        width: clamp(200px, 80vw, 300px);
+        height: 40px;
+        font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    }
+
+    .subscribe_button {
+        width: 80px;
+        height: 40px;
+        font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    }
+
+    .info_box {
+        width: clamp(900px, 90vw, 800px);
+    }
+
+    .info_box h5 {
+        font-size: clamp(0.9rem, 1.4vw, 1rem);
+    }
+
+    .info_box p {
+        font-size: clamp(0.7rem, 1.1vw, 0.8rem);
+    }
+
+    .info_box p i {
+        font-size: clamp(0.9rem, 1.4vw, 1rem);
+    }
+
+    .footer_bar {
+        height: 50px;
+        margin-top: 150px;
+    }
+
+    .footer_text {
+        font-size: clamp(0.6rem, 1.8vw, 0.7rem);
+        height: 18px;
+        line-height: 18px;
+    }
+
+    .social_icons {
+        width: 150px;
+        height: 18px;
+        gap: 10px;
+    }
+
+    .social_link {
+        font-size: 18px;
+    }
+}

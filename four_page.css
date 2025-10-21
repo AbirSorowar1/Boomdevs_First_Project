@@ -1,0 +1,199 @@
+/* ---------- Fourth Page Section ---------- */
+.fourth_page {
+    display: flex;
+    padding: 80px 100px;
+    background-color: #fff;
+    gap: 40px;
+    height: 500px;
+    position: relative;
+}
+
+.fourth_page .text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.fourth_page .text h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: red;
+}
+
+.fourth_page .text h1 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: rgb(0, 0, 0);
+}
+
+.fourth_page .text p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* ---------- Image Part ---------- */
+.image_part {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0 100px;
+}
+
+.image_card {
+    position: relative;
+    width: 238px;
+}
+
+.image_container {
+    position: relative;
+}
+
+.image_card img {
+    width: 238px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.image_card img:hover {
+    transform: scale(1.05);
+}
+
+.sale_tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.image_icons {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.icon_box {
+    background-color: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.love_icon {
+    font-size: 16px;
+    /* Size for emoji heart */
+}
+
+.shop_icon i,
+.eye_icon i {
+    color: #000000;
+    font-size: 16px;
+    /* Size for Font Awesome icons */
+}
+
+.image_info {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.first_lekha {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.circle_box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #f0f0f0;
+    border-radius: 50px;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.star_icon {
+    color: #f1c40f;
+}
+
+.image_info h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.image_info p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.sales {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.price .ash_color {
+    color: #999;
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.price .blue_color {
+    color: #007bff;
+}
+
+.learn_more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    border: 2px solid red;
+    color: red;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.learn_more:hover {
+    background-color: red;
+    color: white;
+    text-decoration: none;
+}
